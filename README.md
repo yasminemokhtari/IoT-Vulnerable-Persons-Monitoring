@@ -123,4 +123,4 @@ Future development will include:
 ## 10. Disclaimer
 
 This project is under development for research and educational purposes. The proposed system is not yet validated for clinical, medical or safety-critical use.
-![Proposed System Architecture](images/system_architecture.png)
+
